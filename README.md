@@ -1,4 +1,4 @@
-# Go Bandwidth Monitor
+# Bandwidth Monitor
 
 A real-time network bandwidth monitoring tool written in Go. Monitor download/upload speeds, total data transferred, and log network usage across different interfaces.
 
